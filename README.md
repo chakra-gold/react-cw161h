@@ -1,3 +1,35 @@
+# visie1 (react-cw161h)
+
+Small React exercise created on [StackBlitz](https://stackblitz.com/edit/react-cw161h): it loads a list of people from
+`/api/people`, sorts it by name and shows each name in its eye color, with a "delete" button per person and a dropdown
+that lists everyone with a remove button. In development, `src/setupProxy.js` forwards `/api` to `https://swapi.co`
+(the Star Wars API) through `http-proxy-middleware`.
+
+## Recap (2020)
+
+Project stopped: three commits, from 2020-01-31 to 2020-02-03, and none since then. The first two created the app with
+Create React App and a hard-coded list of Star Wars characters; the last one replaced that list with the request to
+`/api/people` through the development proxy. Dependabot opened
+dependency bump PRs from 2020 to 2023, and 21 of them are still open, none merged. History:
+[`CHANGELOG.md`](CHANGELOG.md).
+
+## Stack
+
+- React 16 (class components) with Create React App (`react-scripts` 3.3.1)
+- `http-proxy-middleware` for the development proxy
+- Yarn
+
+## Running
+
+```bash
+yarn install
+yarn start   # http://localhost:3000
+```
+
+The rest of this file is the original Create React App guide.
+
+---
+
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 ## Available Scripts
